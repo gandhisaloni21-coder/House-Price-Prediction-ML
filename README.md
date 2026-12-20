@@ -67,3 +67,7 @@ The model was evaluated using:
 ## 👨‍💻 Author
 
 My First Machine Learning Project 🚀
+
+## 📊 Actual vs Predicted House Prices
+
+![Actual vs Predicted Graph](actual_vs_predicted.png)
